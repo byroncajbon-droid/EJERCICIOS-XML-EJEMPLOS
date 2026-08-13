@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- ELEMENTOS XML -->
+<categoria nombre="Tecnologia">
+    <libro titulo="Learning Amazon Web Services"
+    autor="Byron Bolaj">
+    <precio>20 USD</precio>
+    </libro>
+</categoria>

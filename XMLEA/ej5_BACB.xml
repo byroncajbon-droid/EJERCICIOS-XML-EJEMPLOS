@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productos>
+    <producto>
+        <id>10</id>
+        <marca>Nike</marca>
+        <categoria>Camiseta</categoria>
+        <precio>199.00</precio>
+    </producto>
+    <productoo>
+        <id>10</id>
+        <marca>Adidas</marca>
+        <categoria>Sudaderas</categoria>
+        <precio>199.00</precio>
+    </productoo>
+</productos>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?> <!--Declaracion XML: Version y codificacon -->
+<profesor>
+    <nombre>Byron</nombre>
+    <apellidos>Cajbon Bolaj</apellidos>
+    <fecha-de-nacimiento>
+        <día>28</día>
+        <mes>2</mes>
+        <año>2030</año>
+    </fecha-de-nacimiento>
+</profesor>

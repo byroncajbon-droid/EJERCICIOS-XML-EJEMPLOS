@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- ELEMENTOS XML-->
+<ListaInvitacion>
+    <familia>
+        <tia>
+            <nombre>Byron</nombre>
+            <nombre>Arnoldo</nombre>
+        </tia>
+    </familia>
+</ListaInvitacion>

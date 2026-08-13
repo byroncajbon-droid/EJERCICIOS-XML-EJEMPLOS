@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<usuario>
+    <id>10</id>
+    <nombre>Byron Bolaj</nombre>
+    <email>byroncajbon@emilianisomascos.edu.gt</email>
+    <activo>true</activo>
+</usuario>

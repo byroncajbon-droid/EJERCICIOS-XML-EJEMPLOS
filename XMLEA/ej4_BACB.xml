@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<factura>
+    <fecha>15/05/2024</fecha>
+    <cliente>
+        <nombre>Byron Bolaj</nombre>
+        <id>CLT-10</id>
+    </cliente>
+    <total>1250.00</total>
+</factura>
